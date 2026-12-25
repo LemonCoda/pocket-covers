@@ -5,7 +5,7 @@
 **Requires:** Your own artwork (use [Mini Scraper ↗](https://github.com/tzubertowski/mini-scraper-cfw), [LaunchBox ↗](https://www.launchbox-app.com/) or a similar tool)
 
 1. Open the [web app](https://lemoncoda.github.io/pocket-covers/) in desktop **Chrome or Edge**.  
-   (or [Download ZIP](https://github.com/LemonCoda/pocket-covers/releases/latest/download/PocketCovers-Offline.zip) → extract → open **START.html**)
+   (or [Download ZIP](https://github.com/LemonCoda/pocket-covers/releases/download/v0.6.27/PocketCovers-0.6.27.zip) → extract → open **START.html**)
 2. **Choose SD card → select the root of the SD card itself (the root folder contains Assets etc.) → allow read/write access → Install Core.**
 3. Put all of your Artwork into the Imgs folder of each system `Assets\<system>\common\Imgs`. **You'll need to supply your own artwork** (see section "Artwork" below).
 4. Then **Build Covers**.
